@@ -1,0 +1,32 @@
+{
+  "name": "dockerlint",
+  "version": "0.1.0",
+  "description": "Audit Dockerfiles offline: latest tags, missing USER, secrets in ENV, apt cache left behind, ADD vs COPY, missing HEALTHCHECK",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "dockerlint": "bin/dockerlint.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "docker",
+    "dockerfile",
+    "lint",
+    "containers",
+    "supply-chain",
+    "devops"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
